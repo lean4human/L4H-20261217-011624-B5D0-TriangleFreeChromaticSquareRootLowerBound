@@ -1,3 +1,23 @@
+# Erdős’s square-root lower-bound question for triangle-free graphs
+
+## Original statement
+
+For each integer $n\ge 2$, let
+$$
+f(n)=\max\{\chi(G): G\text{ is triangle-free and has exactly }n\text{ vertices}\}.
+$$
+Does there exist a real constant $c>0$ such that, for every sufficiently large $n$, $f(n)>c\sqrt n$?
+
+## Source or original work
+
+Paul Erdős, Some remarks on chromatic graphs (1967), P 573, p. 253. The related extremal function is indexed as Erdős Problem 1104.
+
+## Definitions and assumptions
+
+Graphs are finite, simple, and undirected. The notation $\chi(G)$ denotes the ordinary vertex chromatic number.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
