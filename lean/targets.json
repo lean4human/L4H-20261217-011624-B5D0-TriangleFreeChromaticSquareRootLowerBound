@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011624-B5D0-TriangleFreeChromaticSquareRootLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "da71ecca7be9f7eab58cd2a3f4a887f5d5ce3d634719e9e2899cf12ee678dbcb",
+      "source": {
+        "revision": "cd851f29f88776bde28d32a36d359a6ee7d77265",
+        "path": "README.md",
+        "sha256": "ca4b8933afcf8e22bf060cc361120244c1556388e21d4ce522ec04f8b3334391",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "P 573, p. 253 (PDF p. 1), the paragraph immediately before the theorem.",
+        "prior_credit": "Paul Erdős posed P 573. Theorem 1 of Davies and Illingworth gives a negative answer because the ratio to the square root of the vertex count tends to zero."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 2$, let\n$$\nf(n)=\\max\\{\\chi(G): G\\text{ is triangle-free and has exactly }n\\text{ vertices}\\}.\n$$\nDoes there exist a real constant $c>0$ such that, for every sufficiently large $n$, $f(n)>c\\sqrt n$?",
+          "title": "Erdős’s square-root lower-bound question for triangle-free graphs",
+          "value": "This records the specific growth-rate question Erdős asked and the logarithmic factor that decides it."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，令\n$$\nf(n)=\\max\\{\\chi(G):G\\text{ 是恰有 }n\\text{ 个顶点的无三角形图}\\}\n$$\n是否存在实常数 $c>0$，使得对所有充分大的 $n$ 都有 $f(n)>c\\sqrt n$？",
+          "title": "Erdős 关于无三角形图色数平方根下界的提问",
+          "value": "本题保留 Erdős 对原增长阶的提问，并刻画决定答案的对数因子。"
+        }
+      }
+    }
+  }
 }
